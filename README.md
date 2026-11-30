@@ -1,5 +1,5 @@
 # LGAR: Zero-Shot LLM-Guided Neural Ranking for Abstract Screening in Systematic Literature Reviews
-This repo contains the code used for the paper [TODO: link]
+This repo contains the code used for the [paper](https://aclanthology.org/2025.findings-acl.412/). 
 
 ## Table of Contents
 - [Requirements](#requirements)
@@ -101,3 +101,29 @@ This section describes how the experiments can be evaluated using the script ```
 - The model paths need to be set according to the models' location.
 - If the script is provided with an index which is not equal to 1, the query for the ranker is the title of the SLR; otherwise the query is title and research questions of the SLR
 - The evaluation of the dense ranker can be performed as described in the previous section, but it is necessary to set ```is_lm_only=True```
+
+
+# Citation
+
+If you find this repository or the paper useful for your work, please cite 
+```
+@inproceedings{jaumann-etal-2025-lgar,
+    title = "{LGAR}: Zero-Shot {LLM}-Guided Neural Ranking for Abstract Screening in Systematic Literature Reviews",
+    author = "Jaumann, Christian  and
+      Wiedholz, Andreas  and
+      Friedrich, Annemarie",
+    editor = "Che, Wanxiang  and
+      Nabende, Joyce  and
+      Shutova, Ekaterina  and
+      Pilehvar, Mohammad Taher",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {ACL} 2025",
+    month = jul,
+    year = "2025",
+    address = "Vienna, Austria",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.findings-acl.412/",
+    doi = "10.18653/v1/2025.findings-acl.412",
+    pages = "7910--7927",
+    ISBN = "979-8-89176-256-5"
+}
+```
